@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "sensitivity": "public",
+  "description": "Synthetic text corpus for tokenization comparison. Strings are measured exactly as written.",
+  "cases": [
+    {"id": "simple-01", "category": "simple_words", "text": "bonjour"},
+    {"id": "complex-01", "category": "complex_words", "text": "anticonstitutionnellement"},
+    {"id": "complex-02", "category": "complex_words", "text": "interopérabilité"},
+    {"id": "complex-03", "category": "complex_words", "text": "désindustrialisation"},
+    {"id": "apostrophe-01", "category": "apostrophe", "text": "aujourd'hui"},
+    {"id": "apostrophe-02", "category": "apostrophe", "text": "L'intelligence artificielle transforme notre quotidien."},
+    {"id": "emoji-01", "category": "emoji", "text": "🚀 🤖 😊"},
+    {"id": "url-01", "category": "url", "text": "https://www.example.com/test?value=123"},
+    {"id": "email-01", "category": "email", "text": "contact@example.com"},
+    {"id": "punctuation-01", "category": "punctuation", "text": "Hello, world!"},
+    {"id": "whitespace-01", "category": "whitespace", "text": "  leading and trailing  "},
+    {"id": "accent-01", "category": "accent", "text": "Élève, où êtes-vous déjà allé ?"},
+    {"id": "number-01", "category": "number", "text": "2026-12-21"},
+    {"id": "number-02", "category": "number", "text": "1 234 567,89 €"},
+    {"id": "short-01", "category": "short_sentence", "text": "Les petits modèles peuvent compter les pièces."},
+    {"id": "long-01", "category": "long_sentence", "text": "Le nombre de tokens dépend du texte, du vocabulaire du modèle et du mécanisme de découpage utilisé, donc il ne correspond pas forcément au nombre de mots."},
+    {"id": "prefix-suffix-01", "category": "prefix_suffix", "text": "reconnaissablement"},
+    {"id": "prefix-suffix-02", "category": "prefix_suffix", "text": "développeuses"}
+  ]
+}

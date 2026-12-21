@@ -1,0 +1,50 @@
+{
+  "tokenizers": {
+    "totals": {
+      "Qwen 2.5 3B": 151,
+      "Qwen 3.5 4B": 141,
+      "Mistral 7B v0.3": 182
+    },
+    "whitespace_chunks": 67,
+    "differing_cases": 15,
+    "url_counts": {
+      "Qwen 2.5 3B": 12,
+      "Qwen 3.5 4B": 12,
+      "Mistral 7B v0.3": 15
+    },
+    "apostrophe_pieces": {
+      "Qwen 2.5 3B": ["au", "jourd", "'hui"],
+      "Qwen 3.5 4B": ["aujourd", "'hui"],
+      "Mistral 7B v0.3": ["▁au", "jour", "d", "'", "hui"]
+    }
+  },
+  "ollama": {
+    "models": ["qwen2.5:3b", "qwen3.5:4b", "mistral:7b"],
+    "recorded_usage": {
+      "qwen2.5:3b": {
+        "generation-short.md": [55, 26],
+        "generation-detailed.md": [67, 581],
+        "generation-structured.md": [71, 245]
+      },
+      "qwen3.5:4b": {
+        "generation-short.md": [39, 29],
+        "generation-detailed.md": [50, 263],
+        "generation-structured.md": [57, 123]
+      },
+      "mistral:7b": {
+        "generation-short.md": [34, 60],
+        "generation-detailed.md": [44, 241],
+        "generation-structured.md": [54, 202]
+      }
+    }
+  },
+  "gemini": {
+    "model": "models/gemini-3.1-flash-lite",
+    "count_tokens": 19,
+    "recorded_usage": {
+      "generation-short.md": [28, 30, 58],
+      "generation-detailed.md": [38, 241, 279],
+      "generation-structured.md": [46, 173, 219]
+    }
+  }
+}
