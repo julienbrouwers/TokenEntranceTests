@@ -1,5 +1,7 @@
 # EXP-006 minimal reproduction
 
+By [Julien Brouwers](https://julienbrouwers.fr/en/), AI & Product Consultant. Full article: [A Token Is Not a Word](https://julienbrouwers.hashnode.dev/a-token-is-not-a-word-testing-local-llm-tokenizers-and-ollama-usage-counters).
+
 Reproduction kit for **A Token Is Not a Word: Local LLM Tokenizers and Ollama Usage
 Counters**. It keeps three evidence paths separate:
 
